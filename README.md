@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+Perkenalkan nama saya Muhammad Khafidz Miftakhurrohman<br>
+saya adalah mahasiswa informatika di Universitas Bhinneka PGRI<br>
+
+hobi saya : anime,musik dan mendaki gunung
+
+
 <!--
 **Zned12/Zned12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
